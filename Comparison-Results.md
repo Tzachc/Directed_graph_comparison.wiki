@@ -10,3 +10,4 @@ All results were tested on identical graphs.
 |Graph_name| shortest_path| connected_component | connected_components|
 |:--------:|-------------:|
 |G_10_80_0| 0 | 0 | 0
+
