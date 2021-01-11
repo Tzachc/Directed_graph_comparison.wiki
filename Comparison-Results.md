@@ -11,3 +11,7 @@ All results were tested on identical graphs.
 |:--------:|-------------:|
 |G_10_80_0| 0 | 0 | 0
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
