@@ -8,7 +8,23 @@ All results were tested on identical graphs.
 
 ##  PYTHON : 
 
-| Graph name  | shortest_path | connected_components |
-| ------------- | ------------- | ------|
-| Content Cell  | Content Cell  | 0     |
-| Content Cell  | Content Cell  | 0     |
+| Graph name  | shortest_path   | connected_components | connected_component(node_id)|
+| ------------- | ------------- | -------------------  | ----------------------------|
+| G_10_80_0     | 0.0           | 0.01                 | 
+| G_100_800_0   | 0.0           | 0.03                 |
+| G_1000_8000_0 | 0.25         | 0.35                  |
+| G_10000_80000_0 | 0.270        | 2.432               |
+|G_20000_160000_0 | 0.601       | 7.775                |
+|G_30000_240000_0 | 1.012       | 28.945               |
+
+## Networkx : 
+
+| Graph name    | shortest_path | connected_components|
+| ------------- | ------------- | -------------------|
+| G_10_80_0     | 0.0           | 0                  |
+| G_100_800_0   | 0.0           | 0                  |
+| G_1000_8000_0 | 0.0           | 0.0                |
+| G_10000_80000_0 | 0.0        | 0.342               |
+|G_20000_160000_0 | 0.0       | 1.01                 |
+|G_30000_240000_0 | 0.0       | 4.389                |
+
